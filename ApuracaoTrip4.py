@@ -36,7 +36,7 @@ for link in links:
     
     driver.get(link)
     
-    time.sleep(random.uniform(4, 7))
+    time.sleep(random.uniform(3, 5))
     
     driver.execute_script("window.scrollTo(0, document.body.scrollHeight/3);")
     time.sleep(random.uniform(2, 4))
